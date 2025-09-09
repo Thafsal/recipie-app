@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #504cc9;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    background-color: #3f3ab7;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+input {
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: none;
+    width: 250px;
+    margin: 0.5rem;
+}
+
+button {
+    background-color: #3f3ab7;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0.5rem;
+}
+
+button:hover {
+    background-color: #2f2a94;
+}
+
+#recipeResults {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background: white;
+    color: black;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
+.card h5 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: #504cc9;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+#loading {
+    margin: 20px auto;
+}
+
+
+@media (max-width: 600px) {
+    input {
+        width: 80%;
+    }
+
+    #recipeResults {
+        flex-direction: column;
+        align-items: center;
+    }
+}
